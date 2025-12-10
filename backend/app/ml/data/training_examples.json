@@ -1,0 +1,386 @@
+[
+    {
+        "text": "organize my downloads folder",
+        "intent": "organize_files",
+        "entities": [
+            {
+                "start": 11,
+                "end": 19,
+                "label": "LOCATION",
+                "value": "downloads"
+            }
+        ]
+    },
+    {
+        "text": "sort files in my desktop by type",
+        "intent": "organize_files",
+        "entities": [
+            {
+                "start": 17,
+                "end": 24,
+                "label": "LOCATION",
+                "value": "desktop"
+            },
+            {
+                "start": 28,
+                "end": 32,
+                "label": "CRITERIA",
+                "value": "type"
+            }
+        ]
+    },
+    {
+        "text": "clean up my documents folder by date",
+        "intent": "organize_files",
+        "entities": [
+            {
+                "start": 12,
+                "end": 21,
+                "label": "LOCATION",
+                "value": "documents"
+            },
+            {
+                "start": 32,
+                "end": 36,
+                "label": "CRITERIA",
+                "value": "date"
+            }
+        ]
+    },
+    {
+        "text": "arrange pictures by size",
+        "intent": "organize_files",
+        "entities": [
+            {
+                "start": 8,
+                "end": 16,
+                "label": "LOCATION",
+                "value": "pictures"
+            },
+            {
+                "start": 20,
+                "end": 24,
+                "label": "CRITERIA",
+                "value": "size"
+            }
+        ]
+    },
+    {
+        "text": "find all PDF files",
+        "intent": "find_files",
+        "entities": [
+            {
+                "start": 9,
+                "end": 12,
+                "label": "FILE_TYPE",
+                "value": "pdf"
+            }
+        ]
+    },
+    {
+        "text": "search for images from last month",
+        "intent": "find_files",
+        "entities": [
+            {
+                "start": 11,
+                "end": 17,
+                "label": "FILE_TYPE",
+                "value": "images"
+            },
+            {
+                "start": 23,
+                "end": 33,
+                "label": "TIME_REF",
+                "value": "last month"
+            }
+        ]
+    },
+    {
+        "text": "locate all documents named report",
+        "intent": "find_files",
+        "entities": [
+            {
+                "start": 11,
+                "end": 20,
+                "label": "FILE_TYPE",
+                "value": "documents"
+            },
+            {
+                "start": 27,
+                "end": 33,
+                "label": "SEARCH_TERM",
+                "value": "report"
+            }
+        ]
+    },
+    {
+        "text": "find videos larger than 100MB",
+        "intent": "find_files",
+        "entities": [
+            {
+                "start": 5,
+                "end": 11,
+                "label": "FILE_TYPE",
+                "value": "videos"
+            },
+            {
+                "start": 24,
+                "end": 29,
+                "label": "SIZE",
+                "value": "100MB"
+            }
+        ]
+    },
+    {
+        "text": "delete old files from downloads",
+        "intent": "delete_files",
+        "entities": [
+            {
+                "start": 7,
+                "end": 10,
+                "label": "TIME_REF",
+                "value": "old"
+            },
+            {
+                "start": 22,
+                "end": 31,
+                "label": "LOCATION",
+                "value": "downloads"
+            }
+        ]
+    },
+    {
+        "text": "remove duplicate photos",
+        "intent": "delete_files",
+        "entities": [
+            {
+                "start": 7,
+                "end": 16,
+                "label": "CRITERIA",
+                "value": "duplicate"
+            },
+            {
+                "start": 17,
+                "end": 23,
+                "label": "FILE_TYPE",
+                "value": "photos"
+            }
+        ]
+    },
+    {
+        "text": "clean files older than 6 months",
+        "intent": "delete_files",
+        "entities": [
+            {
+                "start": 12,
+                "end": 31,
+                "label": "TIME_REF",
+                "value": "older than 6 months"
+            }
+        ]
+    },
+    {
+        "text": "backup my documents to external drive",
+        "intent": "backup_files",
+        "entities": [
+            {
+                "start": 10,
+                "end": 19,
+                "label": "LOCATION",
+                "value": "documents"
+            },
+            {
+                "start": 23,
+                "end": 37,
+                "label": "DESTINATION",
+                "value": "external drive"
+            }
+        ]
+    },
+    {
+        "text": "copy important files to D drive",
+        "intent": "backup_files",
+        "entities": [
+            {
+                "start": 5,
+                "end": 15,
+                "label": "CRITERIA",
+                "value": "important"
+            },
+            {
+                "start": 26,
+                "end": 33,
+                "label": "DESTINATION",
+                "value": "D drive"
+            }
+        ]
+    },
+    {
+        "text": "archive all projects to backup folder",
+        "intent": "backup_files",
+        "entities": [
+            {
+                "start": 12,
+                "end": 20,
+                "label": "FILE_TYPE",
+                "value": "projects"
+            },
+            {
+                "start": 24,
+                "end": 37,
+                "label": "DESTINATION",
+                "value": "backup folder"
+            }
+        ]
+    },
+    {
+        "text": "open chrome",
+        "intent": "open_app",
+        "entities": [
+            {
+                "start": 5,
+                "end": 11,
+                "label": "APP_NAME",
+                "value": "chrome"
+            }
+        ]
+    },
+    {
+        "text": "launch visual studio code",
+        "intent": "open_app",
+        "entities": [
+            {
+                "start": 7,
+                "end": 25,
+                "label": "APP_NAME",
+                "value": "visual studio code"
+            }
+        ]
+    },
+    {
+        "text": "start spotify",
+        "intent": "open_app",
+        "entities": [
+            {
+                "start": 6,
+                "end": 13,
+                "label": "APP_NAME",
+                "value": "spotify"
+            }
+        ]
+    },
+    {
+        "text": "run notepad",
+        "intent": "open_app",
+        "entities": [
+            {
+                "start": 4,
+                "end": 11,
+                "label": "APP_NAME",
+                "value": "notepad"
+            }
+        ]
+    },
+    {
+        "text": "show system information",
+        "intent": "system_info",
+        "entities": [
+            {
+                "start": 5,
+                "end": 23,
+                "label": "INFO_TYPE",
+                "value": "system information"
+            }
+        ]
+    },
+    {
+        "text": "check CPU usage",
+        "intent": "system_info",
+        "entities": [
+            {
+                "start": 6,
+                "end": 9,
+                "label": "INFO_TYPE",
+                "value": "cpu"
+            }
+        ]
+    },
+    {
+        "text": "display memory stats",
+        "intent": "system_info",
+        "entities": [
+            {
+                "start": 8,
+                "end": 14,
+                "label": "INFO_TYPE",
+                "value": "memory"
+            }
+        ]
+    },
+    {
+        "text": "get disk space",
+        "intent": "system_info",
+        "entities": [
+            {
+                "start": 4,
+                "end": 8,
+                "label": "INFO_TYPE",
+                "value": "disk"
+            }
+        ]
+    },
+    {
+        "text": "remind me to call John at 3pm",
+        "intent": "schedule_task",
+        "entities": [
+            {
+                "start": 17,
+                "end": 21,
+                "label": "TASK",
+                "value": "call John"
+            },
+            {
+                "start": 25,
+                "end": 29,
+                "label": "TIME",
+                "value": "3pm"
+            }
+        ]
+    },
+    {
+        "text": "set alarm for 7am tomorrow",
+        "intent": "schedule_task",
+        "entities": [
+            {
+                "start": 14,
+                "end": 17,
+                "label": "TIME",
+                "value": "7am"
+            },
+            {
+                "start": 18,
+                "end": 26,
+                "label": "TIME_REF",
+                "value": "tomorrow"
+            }
+        ]
+    },
+    {
+        "text": "schedule meeting at 2pm",
+        "intent": "schedule_task",
+        "entities": [
+            {
+                "start": 9,
+                "end": 16,
+                "label": "TASK",
+                "value": "meeting"
+            },
+            {
+                "start": 20,
+                "end": 23,
+                "label": "TIME",
+                "value": "2pm"
+            }
+        ]
+    }
+]

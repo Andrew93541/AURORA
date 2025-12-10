@@ -1,0 +1,40 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Database
+motor==3.3.2
+pymongo==4.6.1
+
+# WebSockets
+websockets==12.0
+
+# ML/NLP (local only) - COMMENTED OUT DUE TO BUILD ISSUES
+# spacy==3.7.2
+# scikit-learn==1.4.0
+# numpy==1.26.3
+
+# Data Validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Utilities
+python-dotenv==1.0.0
+aiofiles==23.2.1
+psutil==5.9.8
+
+# Logging
+loguru==0.7.2
+
+# Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+httpx==0.26.0
+
+# Phase 2
+watchdog==3.0.0

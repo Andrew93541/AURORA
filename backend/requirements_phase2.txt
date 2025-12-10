@@ -1,0 +1,2 @@
+# Add watchdog for file system monitoring
+watchdog==3.0.0
